@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230">
+<style>
+.t{font:700 18px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#ffffff}
+.s{font:600 10px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:1.5px}
+.k{font:600 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8b949e}
+.v{font:700 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#ffffff}
+.l{font:900 30px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#ffffff}
+</style>
+<rect x="0.5" y="0.5" width="459" height="229" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="44" class="l">42</text>
+<text x="76" y="36" class="t">42 Madrid · Piscine</text>
+<text x="76" y="52" class="s">C · SHELL · GIT · PEER LEARNING</text>
+<line x1="28" y1="66" x2="432" y2="66" stroke="#30363d"/>
+<text x="28" y="88" class="k">Login</text><text x="230" y="88" class="v">srascon</text><text x="28" y="110" class="k">Dates</text><text x="230" y="110" class="v">12 Aug – 4 Sep 2026</text><text x="28" y="132" class="k">Modules</text><text x="230" y="132" class="v">Shell00-01 · C00-C04</text><text x="28" y="154" class="k">Team projects</text><text x="230" y="154" class="v">3 Rushes</text><text x="28" y="176" class="k">Exercises delivered</text><text x="230" y="176" class="v">40+</text><text x="28" y="198" class="k">Commits from campus</text><text x="230" y="198" class="v">12</text>
+</svg>
